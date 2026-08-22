@@ -1,4 +1,3 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21601701.svg)](https://doi.org/10.5281/zenodo.21601701)
 # Manufacturing Software Decision Tool — Excel Requirements Matrix
 
 Assess whether a manufacturing quote process needs cost estimating, product configuration, commercial quote control or a connected combination of systems.
