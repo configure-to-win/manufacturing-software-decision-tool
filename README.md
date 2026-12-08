@@ -1,15 +1,15 @@
 # Manufacturing Software Decision Tool — Excel Requirements Matrix
 
-Assess whether a manufacturing quote process needs cost estimating, product configuration, commercial quote control or a connected combination of systems.
+Assess whether your manufacturing quote process needs cost estimating, technical product configuration, commercial quote control or a combination of systems.
 
-This workbook accompanies the [Manufacturing Software Decision Tool by Configure to WIN](https://configure.win/resources/manufacturing-software-decision-tool), where you can answer the same twelve requirements online and receive a requirement-based recommendation in your browser.
+Answer 12 questions to identify which software responsibilities your process needs. Use the Excel requirements matrix to document capability gaps, system ownership and handoffs from estimate to customer-ready quote.
 
 ## Get the tool
 
-- [Download the latest Excel release](../../releases/latest)
-- [Open the Excel workbook](template/manufacturing-estimating-quoting-cpq-requirements-matrix.xlsx)
-- [Use the online decision tool](https://configure.win/resources/manufacturing-software-decision-tool)
-- [Read the decision methodology](docs/methodology.md)
+- [Download the Excel manufacturing software requirements matrix](https://github.com/configure-to-win/manufacturing-software-decision-tool/releases/latest)
+- [Preview the Excel workbook on GitHub](template/manufacturing-estimating-quoting-cpq-requirements-matrix.xlsx)
+- [Use the online Manufacturing Software Decision Tool](https://configure.win/resources/manufacturing-software-decision-tool)
+- [Read the assessment methodology](docs/methodology.md)
 
 ## What this workbook assesses
 
@@ -19,7 +19,7 @@ The workbook helps manufacturing teams distinguish three related but different s
 - **CPQ/product configurator** — what technical product or solution configuration is valid?
 - **Manufacturing quoting software** — what customer price and terms can be offered, approved and released?
 
-The categories can overlap. The workbook recommends process ownership from the requirements entered; it does not prove that every capability must be delivered by a separate product or that one specific software architecture is correct.
+The categories can overlap. The workbook recommends process ownership from the requirements entered; it does not prove that every capability must be delivered by a separate product or that one specific software architecture is correct. In this assessment, the **CPQ/product configurator** category refers to technical product configuration, including option compatibility and engineering constraints.
 
 The assessment evaluates twelve requirements across three categories:
 
@@ -504,6 +504,16 @@ For consistent results:
 - **Record evidence.** Use the Requirements matrix to add examples, ownership, gaps, priorities and implementation notes.
 - **Treat the result as a starting architecture.** Validate the recommendation before selecting software.
 
+## When commercial quote control is part of your scope
+
+Use the guide to [manufacturing estimating software vs quoting software](https://configure.win/resources/manufacturing-quoting-software-vs-estimating-software) to decide where cost estimation ends and commercial pricing begins.
+
+If your assessment identifies a need for commercial quote control, explore [manufacturing quoting software for industrial equipment](https://configure.win/quoting-software-for-manufacturing). Configure to WIN uses product and cost inputs to help commercial teams price, validate and approve the resulting offer. Estimating and engineering systems can continue to own production costs and technical product rules.
+
+- **Price the offer.** Build [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations) using your own prices, costs and commercial inputs.
+- **Check the quote against policy.** Use [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules) to check commercial quote data and calculated results against your rules.
+- **Route exceptions for review.** Use [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to send margin, discount or floor-price exceptions to the responsible approval groups.
+
 ## Limitations and disclaimer
 
 This workbook is a practical assessment, requirements-planning and process-ownership tool. It does **not** provide:
@@ -537,6 +547,6 @@ When reusing or adapting the workbook or documentation, follow the attribution a
 
 ## About Configure to WIN
 
-Configure to WIN develops tools and software for B2B quote control, pricing governance, commercial calculation and approval management.
+[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Learn more at [Configure to WIN](https://configure.win/).
+Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
