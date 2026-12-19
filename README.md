@@ -8,7 +8,7 @@ Answer 12 questions to identify which software responsibilities your process nee
 
 - [Download the Excel manufacturing software requirements matrix](https://github.com/configure-to-win/manufacturing-software-decision-tool/releases/latest)
 - [Preview the Excel workbook on GitHub](template/manufacturing-estimating-quoting-cpq-requirements-matrix.xlsx)
-- [Use the online Manufacturing Software Decision Tool](https://configure.win/resources/manufacturing-software-decision-tool)
+- [Use the online Manufacturing Software Decision Tool](https://configuretowin.com/resources/manufacturing-software-decision-tool)
 - [Read the assessment methodology](docs/methodology.md)
 
 ## What this workbook assesses
@@ -506,13 +506,13 @@ For consistent results:
 
 ## When commercial quote control is part of your scope
 
-Use the guide to [manufacturing estimating software vs quoting software](https://configure.win/resources/manufacturing-quoting-software-vs-estimating-software) to decide where cost estimation ends and commercial pricing begins.
+Use the guide to [manufacturing estimating software vs quoting software](https://configuretowin.com/resources/manufacturing-quoting-software-vs-estimating-software) to decide where cost estimation ends and commercial pricing begins.
 
-If your assessment identifies a need for commercial quote control, explore [manufacturing quoting software for industrial equipment](https://configure.win/quoting-software-for-manufacturing). Configure to WIN uses product and cost inputs to help commercial teams price, validate and approve the resulting offer. Estimating and engineering systems can continue to own production costs and technical product rules.
+If your assessment identifies a need for commercial quote control, explore [manufacturing quoting software for industrial equipment](https://configuretowin.com/quoting-software-for-manufacturing). Configure to WIN uses product and cost inputs to help commercial teams price, validate and approve the resulting offer. Estimating and engineering systems can continue to own production costs and technical product rules.
 
-- **Price the offer.** Build [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations) using your own prices, costs and commercial inputs.
-- **Check the quote against policy.** Use [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules) to check commercial quote data and calculated results against your rules.
-- **Route exceptions for review.** Use [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to send margin, discount or floor-price exceptions to the responsible approval groups.
+- **Price the offer.** Build [custom pricing calculations](https://configuretowin.com/custom-cpq-pricing-calculations) using your own prices, costs and commercial inputs.
+- **Check the quote against policy.** Use [configurable quote validation rules](https://configuretowin.com/configurable-cpq-quote-validation-rules) to check commercial quote data and calculated results against your rules.
+- **Route exceptions for review.** Use [configurable quote approval rules](https://configuretowin.com/configurable-cpq-quote-approval-rules) to send margin, discount or floor-price exceptions to the responsible approval groups.
 
 ## Limitations and disclaimer
 
@@ -547,6 +547,6 @@ When reusing or adapting the workbook or documentation, follow the attribution a
 
 ## About Configure to WIN
 
-[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
+[Configure to WIN](https://configuretowin.com/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
+Explore [configurable CPQ for complex B2B pricing](https://configuretowin.com/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
