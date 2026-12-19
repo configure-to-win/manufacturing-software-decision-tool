@@ -1,4 +1,4 @@
-[Back to README](../README.md) · [Open the Excel workbook](../template/manufacturing-estimating-quoting-cpq-requirements-matrix.xlsx) · [Use the online Manufacturing Software Decision Tool](https://configure.win/resources/manufacturing-software-decision-tool)
+[Back to README](../README.md) · [Open the Excel workbook](../template/manufacturing-estimating-quoting-cpq-requirements-matrix.xlsx) · [Use the online Manufacturing Software Decision Tool](https://configuretowin.com/resources/manufacturing-software-decision-tool)
 
 # Limitations
 
